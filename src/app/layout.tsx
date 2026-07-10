@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, DM_Sans } from "next/font/google";
 import "./globals.css";
-import CustomCursor from "@/components/CustomCursor";
+
 import FilmGrain from "@/components/FilmGrain";
 import Marginalia from "@/components/Marginalia";
 import PixelFloaters from "@/components/ui/PixelFloaters";
@@ -55,7 +55,7 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${dmSans.variable} antialiased`}
     >
       <body className="min-h-screen relative">
-        <CustomCursor />
+
         <FilmGrain />
         <Marginalia />
         <PixelFloaters />
