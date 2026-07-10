@@ -90,31 +90,18 @@ export default function ProjectsSection() {
                 )}
               </div>
 
-              {/* Overlay on hover */}
-              <div
-                className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-opacity duration-500 ${
-                  hoveredProject === project.id ? "opacity-100" : "opacity-0 md:opacity-0"
-                }`}
-              />
+              {/* Gradient Overlay for Text Readability */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
 
-              {/* Always visible on mobile */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent md:hidden" />
-
-              {/* Project Number (always visible) */}
+              {/* Project Number */}
               <div className="absolute top-6 left-6 z-10">
                 <span className="text-editorial-caption text-white/40">
                   {project.id}
                 </span>
               </div>
 
-              {/* Content — revealed on hover (desktop) / always visible (mobile) */}
-              <div
-                className={`absolute bottom-0 left-0 right-0 p-6 md:p-8 z-10 transition-all duration-500 ${
-                  hoveredProject === project.id
-                    ? "translate-y-0 opacity-100"
-                    : "md:translate-y-4 md:opacity-0 translate-y-0 opacity-100"
-                }`}
-              >
+              {/* Content (Always Visible) */}
+              <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 z-10">
                 <p className="text-editorial-caption text-white/50 mb-2">
                   {project.tags}
                 </p>
@@ -126,19 +113,10 @@ export default function ProjectsSection() {
                 </p>
 
                 {/* View link */}
-                <motion.div
-                  className="mt-4 inline-flex items-center gap-2 text-editorial-caption text-white/50 hover:text-white transition-colors"
-                  initial={false}
-                  animate={
-                    hoveredProject === project.id
-                      ? { opacity: 1, x: 0 }
-                      : { opacity: 0, x: -10 }
-                  }
-                  transition={{ duration: 0.3, delay: 0.1 }}
-                >
+                <div className="mt-4 inline-flex items-center gap-2 text-editorial-caption text-white/50 group-hover:text-white transition-colors">
                   <span>VIEW PROJECT</span>
                   <span>→</span>
-                </motion.div>
+                </div>
               </div>
 
               {/* Corner accent */}
