@@ -82,7 +82,7 @@ export const projectsData: ProjectEntry[] = [
     tags: "Machine Learning / Computer Vision",
     description:
       "Developed a computer vision system for presence detection at Sentra Kreasi, leveraging ML models for real-time facial recognition and attendance tracking.",
-    thumbnail_url: "",
+    thumbnail_url: "/computervision.jpeg",
   },
   {
     id: "02",
@@ -90,7 +90,7 @@ export const projectsData: ProjectEntry[] = [
     tags: "Project Manager / Full Stack",
     description:
       "Led full-stack development and project management of a collaborative platform, coordinating cross-functional teams to deliver on time.",
-    thumbnail_url: "",
+    thumbnail_url: "/kitasohib.jpeg",
   },
   {
     id: "03",
@@ -98,7 +98,7 @@ export const projectsData: ProjectEntry[] = [
     tags: "IoT / Hardware Integration",
     description:
       "Engineered an IoT solution integrating hardware sensors with cloud infrastructure for real-time environmental monitoring and data analysis.",
-    thumbnail_url: "",
+    thumbnail_url: "/bestari 1.jpeg",
   },
   {
     id: "04",
@@ -106,7 +106,7 @@ export const projectsData: ProjectEntry[] = [
     tags: "Videography / Photography",
     description:
       "Produced award-winning multimedia content spanning videography and photography, showcasing creative storytelling through visual media.",
-    thumbnail_url: "",
+    thumbnail_url: "/mulmed.jpeg",
   },
 ];
 

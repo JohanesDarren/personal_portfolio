@@ -64,22 +64,30 @@ export default function ProjectsSection() {
               <div
                 className={`absolute inset-0 transition-all duration-700 ease-out ${
                   hoveredProject === project.id
-                    ? "grayscale-0 brightness-100"
-                    : "grayscale brightness-50 md:grayscale md:brightness-50"
+                    ? "grayscale-0 brightness-100 scale-105"
+                    : "grayscale brightness-50 md:grayscale md:brightness-50 scale-100"
                 }`}
               >
-                {/* Gradient placeholder */}
-                <div
-                  className={`w-full h-full ${
-                    index === 0
-                      ? "bg-gradient-to-br from-[#2a1a3a] to-[#1a2a3a]"
-                      : index === 1
-                      ? "bg-gradient-to-br from-[#1a3a2a] to-[#2a3a1a]"
-                      : index === 2
-                      ? "bg-gradient-to-br from-[#3a2a1a] to-[#3a1a2a]"
-                      : "bg-gradient-to-br from-[#1a2a3a] to-[#3a2a1a]"
-                  }`}
-                />
+                {project.thumbnail_url ? (
+                  <img
+                    src={project.thumbnail_url}
+                    alt={project.title}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  /* Gradient placeholder */
+                  <div
+                    className={`w-full h-full ${
+                      index === 0
+                        ? "bg-gradient-to-br from-[#2a1a3a] to-[#1a2a3a]"
+                        : index === 1
+                        ? "bg-gradient-to-br from-[#1a3a2a] to-[#2a3a1a]"
+                        : index === 2
+                        ? "bg-gradient-to-br from-[#3a2a1a] to-[#3a1a2a]"
+                        : "bg-gradient-to-br from-[#1a2a3a] to-[#3a2a1a]"
+                    }`}
+                  />
+                )}
               </div>
 
               {/* Overlay on hover */}
