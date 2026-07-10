@@ -20,9 +20,10 @@ export default function ExperienceSection() {
     <section
       ref={sectionRef}
       id="experience"
-      className="section-container py-24 md:py-40 px-8 md:px-16 lg:px-24"
+      className="section-container py-16 md:py-24 px-8 md:px-16 lg:px-24 relative overflow-hidden"
       onMouseMove={handleMouseMove}
     >
+      <div className="slide-border-top" />
       {/* Following Image (Desktop only) */}
       <div className="hidden md:block">
         <FollowingImage

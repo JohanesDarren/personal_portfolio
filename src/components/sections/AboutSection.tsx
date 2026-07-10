@@ -4,6 +4,7 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { profileData } from "@/data/mock-data";
 import PixelCharacter from "@/components/ui/PixelCharacter";
+import GlowingAura from "@/components/ui/GlowingAura";
 
 export default function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -32,8 +33,15 @@ export default function AboutSection() {
     <section
       ref={sectionRef}
       id="about"
-      className="section-container py-24 md:py-40 px-8 md:px-16 lg:px-24"
+      className="section-container py-16 md:py-24 px-8 md:px-16 lg:px-24 relative overflow-hidden"
     >
+      <div className="slide-border-top" />
+      
+      {/* Prismatic Light Leak matching template */}
+      <div className="absolute right-0 top-1/4 pointer-events-none -z-10 opacity-30 mix-blend-screen overflow-hidden">
+        <GlowingAura size={600} />
+      </div>
+
       <motion.div
         variants={containerVariants}
         initial="hidden"

@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { projectsData } from "@/data/mock-data";
+import GlowingAura from "@/components/ui/GlowingAura";
 
 export default function ProjectsSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -13,8 +14,15 @@ export default function ProjectsSection() {
     <section
       ref={sectionRef}
       id="projects"
-      className="py-24 md:py-40 px-8 md:px-16 lg:px-24 bg-bg-dark text-accent"
+      className="py-16 md:py-24 px-8 md:px-16 lg:px-24 text-accent relative overflow-hidden"
     >
+      <div className="slide-border-top" />
+
+      {/* Prismatic Light Leak matching template */}
+      <div className="absolute right-0 bottom-1/4 pointer-events-none -z-10 opacity-25 mix-blend-screen overflow-hidden">
+        <GlowingAura size={600} />
+      </div>
+
       <div className="max-w-7xl mx-auto w-full">
         {/* Section Label */}
         <motion.div

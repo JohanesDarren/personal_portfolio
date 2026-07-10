@@ -73,7 +73,20 @@ html {
 }
 
 body {
-  background-color: var(--color-bg-primary);
+  background-color: var(--color-bg-dark);
+  background-image: 
+    radial-gradient(1px 1px at 25px 35px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 85px 125px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1.5px 1.5px at 145px 225px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(2px 2px at 255px 75px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1px 1px at 305px 295px, rgba(255, 255, 255, 0.5), transparent),
+    /* Second layer (larger/different grid) for non-repeating depth */
+    radial-gradient(1px 1px at 50px 100px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 180px 320px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(2px 2px at 290px 210px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 410px 80px, rgba(255, 255, 255, 0.5), transparent);
+  background-size: 370px 370px, 490px 490px;
+  background-repeat: repeat;
   color: var(--color-text-primary);
   font-family: var(--font-body);
   overflow-x: hidden;
@@ -240,4 +253,30 @@ body {
 ::selection {
   background: var(--color-text-primary);
   color: var(--color-bg-primary);
+}
+
+/* --- Slide Borders --- */
+.slide-border-top {
+  position: absolute;
+  top: 0;
+  left: 2rem;
+  right: 2rem;
+  height: 1px;
+  background-color: var(--color-border);
+  opacity: 0.3;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .slide-border-top {
+    left: 4rem;
+    right: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slide-border-top {
+    left: 6rem;
+    right: 6rem;
+  }
 }

@@ -16,8 +16,9 @@ export default function FooterSection() {
     <footer
       ref={sectionRef}
       id="contact"
-      className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 py-24 overflow-hidden"
+      className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 md:py-24 overflow-hidden"
     >
+      <div className="slide-border-top" />
       <div className="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center">
         {/* Section Label */}
         <motion.div
