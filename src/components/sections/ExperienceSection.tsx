@@ -5,6 +5,7 @@ import { motion, useInView } from "framer-motion";
 import { experienceData } from "@/data/mock-data";
 import FollowingImage from "@/components/ui/FollowingImage";
 import PixelCharacter from "@/components/ui/PixelCharacter";
+import GlowingAura from "@/components/ui/GlowingAura";
 
 export default function ExperienceSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -24,6 +25,15 @@ export default function ExperienceSection() {
       onMouseMove={handleMouseMove}
     >
       <div className="slide-border-top" />
+      
+      {/* Prismatic Light Leak (Sprinkles at sides) */}
+      <div className="absolute -left-32 top-1/4 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={500} />
+      </div>
+      <div className="absolute -right-32 bottom-1/4 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={450} />
+      </div>
+
       {/* Following Image (Desktop only) */}
       <div className="hidden md:block">
         <FollowingImage

@@ -53,9 +53,6 @@ export default function HeroSection() {
           
           <div className="absolute bottom-0 w-full">
             <div className="relative w-full">
-              <div className="absolute -top-[96px] left-6 md:left-12 pointer-events-auto z-30">
-                <PixelCharacter id={7} size={80} animateFloat={false} hoverEffect="bounce" />
-              </div>
               <div className="w-full h-[1px] bg-border-dark mb-4" />
             </div>
             <div className="flex justify-between items-end">
@@ -74,8 +71,13 @@ export default function HeroSection() {
       </motion.div>
 
       {/* Massive Typography */}
-      <div className="z-10 text-center relative pointer-events-none flex flex-col items-center">
-        <div className="overflow-hidden">
+      <div className="z-10 text-center relative flex flex-col items-center">
+        {/* Center Static Photo directly inside typography */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-auto">
+          <PixelCharacter id={7} size={160} animateFloat={false} hoverEffect="none" />
+        </div>
+
+        <div className="overflow-hidden pointer-events-none">
           <motion.h1
             variants={textRevealVariants}
             initial="hidden"

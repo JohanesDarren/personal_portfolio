@@ -19,8 +19,13 @@ export default function ProjectsSection() {
       <div className="slide-border-top" />
 
       {/* Prismatic Light Leak matching template */}
-      <div className="absolute right-0 bottom-1/4 pointer-events-none -z-10 opacity-25 mix-blend-screen overflow-hidden">
+      <div className="absolute -right-20 bottom-1/4 pointer-events-none -z-10 mix-blend-screen">
         <GlowingAura size={600} />
+      </div>
+      
+      {/* Prismatic Light Leak (Sprinkles at sides) */}
+      <div className="absolute -left-40 top-1/3 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={500} />
       </div>
 
       <div className="max-w-7xl mx-auto w-full">

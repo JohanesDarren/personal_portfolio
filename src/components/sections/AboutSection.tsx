@@ -38,8 +38,13 @@ export default function AboutSection() {
       <div className="slide-border-top" />
       
       {/* Prismatic Light Leak matching template */}
-      <div className="absolute right-0 top-1/4 pointer-events-none -z-10 opacity-30 mix-blend-screen overflow-hidden">
+      <div className="absolute -right-20 top-1/4 pointer-events-none -z-10 mix-blend-screen">
         <GlowingAura size={600} />
+      </div>
+      
+      {/* Prismatic Light Leak (Sprinkles at sides) */}
+      <div className="absolute -left-40 bottom-1/4 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={500} />
       </div>
 
       <motion.div

@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { profileData } from "@/data/mock-data";
 import PixelCharacter from "@/components/ui/PixelCharacter";
+import GlowingAura from "@/components/ui/GlowingAura";
 
 export default function FooterSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -19,6 +20,15 @@ export default function FooterSection() {
       className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 md:py-24 overflow-hidden"
     >
       <div className="slide-border-top" />
+      
+      {/* Prismatic Light Leak (Sprinkles at sides) */}
+      <div className="absolute -left-20 top-1/3 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={400} />
+      </div>
+      <div className="absolute -right-40 bottom-1/4 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={500} />
+      </div>
+
       <div className="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center">
         {/* Section Label */}
         <motion.div
@@ -32,42 +42,39 @@ export default function FooterSection() {
           </p>
         </motion.div>
 
-        {/* Massive Typography */}
+        {/* Smaller Typography */}
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 60 }}
           transition={{ duration: 1.2, delay: 0.2 }}
           className="mb-16 md:mb-24"
         >
-          <h2 className="text-editorial-massive text-text-primary leading-none">
+          <h2 className="text-editorial-hero text-text-primary leading-none">
             <span className="block">Blessed</span>
             <span className="block">With The</span>
-            <span
-              className="hoverable inline-block relative"
-              onMouseEnter={() => setIsHoveringBest(true)}
-              onMouseLeave={() => setIsHoveringBest(false)}
-            >
+            <span className="inline-block relative mt-2">
               {bestLetters.map((letter, index) => (
                 <motion.span
                   key={index}
                   className="inline-block"
                   animate={
-                    isHoveringBest
+                    isInView
                       ? {
-                          y: [0, -8, 0],
+                          y: [0, -10, 0],
                           color: [
-                            "#111111",
-                            `hsl(${index * 70 + 200}, 60%, 50%)`,
-                            "#111111",
+                            "#ffffff",
+                            `hsl(${index * 70 + 200}, 80%, 60%)`,
+                            "#ffffff",
                           ],
                         }
                       : { y: 0, color: "#111111" }
                   }
                   transition={{
-                    duration: 0.6,
-                    delay: index * 0.08,
-                    repeat: isHoveringBest ? Infinity : 0,
-                    repeatDelay: 0.5,
+                    duration: 2.5,
+                    delay: 0.8 + index * 0.15,
+                    ease: "easeInOut",
+                    repeat: Infinity,
+                    repeatDelay: 3,
                   }}
                 >
                   {letter}

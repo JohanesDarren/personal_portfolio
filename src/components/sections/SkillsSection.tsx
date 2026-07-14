@@ -20,8 +20,13 @@ export default function SkillsSection() {
       <div className="slide-border-top" />
       
       {/* Prismatic Light Leak matching template */}
-      <div className="absolute left-0 bottom-1/4 pointer-events-none -z-10 opacity-25 mix-blend-screen overflow-hidden">
+      <div className="absolute -left-20 bottom-1/4 pointer-events-none -z-10 mix-blend-screen">
         <GlowingAura size={600} />
+      </div>
+      
+      {/* Prismatic Light Leak (Sprinkles at sides) */}
+      <div className="absolute -right-40 top-1/4 pointer-events-none -z-10 mix-blend-screen">
+        <GlowingAura size={500} />
       </div>
 
       <div className="max-w-6xl mx-auto w-full">
