@@ -57,7 +57,7 @@ export default function PixelCharacter({
       <motion.img
         src={`/${id}.svg`}
         alt={`Pixel character representation ${id}`}
-        className="w-full h-auto object-contain transition-all duration-300 filter grayscale brightness-75 hover:grayscale-0 hover:brightness-100"
+        className="w-full h-auto object-contain transition-all duration-300"
         style={{ imageRendering: "pixelated" }}
         variants={hoverVariants}
         loading="lazy"

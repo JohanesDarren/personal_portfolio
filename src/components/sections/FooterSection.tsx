@@ -98,13 +98,7 @@ export default function FooterSection() {
             <span className="w-4 h-[1px] bg-text-muted group-hover:w-8 group-hover:bg-text-primary transition-all duration-300" />
             {profileData.email}
           </a>
-          <a
-            href={`tel:${profileData.phone.replace(/\s/g, "")}`}
-            className="hoverable text-editorial-caption text-text-secondary hover:text-text-primary transition-colors duration-300 flex items-center gap-2 group"
-          >
-            <span className="w-4 h-[1px] bg-text-muted group-hover:w-8 group-hover:bg-text-primary transition-all duration-300" />
-            {profileData.phone}
-          </a>
+
           <a
             href={`https://instagram.com/${profileData.instagram.replace("@", "")}`}
             target="_blank"

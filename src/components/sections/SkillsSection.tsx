@@ -47,7 +47,7 @@ export default function SkillsSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
           transition={{ duration: 1, delay: 0.1 }}
-          className="text-editorial-heading text-accent mb-20 md:mb-28"
+          className="text-editorial-heading text-accent mb-12 md:mb-16"
         >
           THE TECHNICAL
           <br />
@@ -68,7 +68,7 @@ export default function SkillsSection() {
         </div>
 
         {/* Bottom decorative line */}
-        <div className="relative mt-24 md:mt-32 w-full">
+        <div className="relative mt-16 md:mt-20 w-full">
           <div className="absolute -top-11 right-12 md:right-24 pointer-events-auto z-30">
             <PixelCharacter id={5} size={42} animateFloat={false} hoverEffect="bounce" />
           </div>

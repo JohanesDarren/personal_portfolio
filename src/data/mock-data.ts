@@ -42,7 +42,7 @@ export const profileData: Record<string, string> = {
   mission:
     "To engineer platforms and curate media that elevate user experiences and streamline complex operations.",
   email: "johanesdarren13@gmail.com",
-  phone: "+62 823 2090 8035",
+
   instagram: "@jodarren_",
 };
 

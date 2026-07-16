@@ -63,45 +63,50 @@ export default function AboutSection() {
           ABOUT ME
         </motion.h2>
 
-        {/* Editorial Two-Column Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16">
+        {/* Editorial Layout */}
+        <div className="flex flex-col gap-16 md:gap-20">
           {/* Main body copy */}
-          <motion.div variants={itemVariants} className="md:col-span-7">
-            <p className="text-editorial-body text-text-secondary leading-relaxed mb-8">
+          <motion.div variants={itemVariants} className="max-w-3xl">
+            <p className="text-editorial-body text-text-secondary leading-relaxed mb-10 text-lg">
               {profileData.about_text}
             </p>
 
-            {/* Decorative divider */}
-            <div className="w-16 h-[1px] bg-border mb-8" />
-
-            <p className="text-editorial-caption text-text-muted">
-              BASED IN INDONESIA — AVAILABLE WORLDWIDE
-            </p>
+            <div className="flex items-center gap-6">
+              {/* Decorative divider */}
+              <div className="w-16 h-[1px] bg-border" />
+              <p className="text-editorial-caption text-text-muted">
+                BASED IN INDONESIA — AVAILABLE WORLDWIDE
+              </p>
+            </div>
           </motion.div>
 
-          {/* Vision / Mission Block */}
-          <motion.div variants={itemVariants} className="md:col-span-5 relative">
-            <div className="relative overflow-hidden border border-border p-8 md:p-10">
+          {/* Vision / Mission Block - Stretched Full Width */}
+          <motion.div variants={itemVariants} className="w-full relative">
+            <div className="relative overflow-hidden border border-border p-8 md:p-12">
               {/* Prismatic Light Leak Overlay */}
               <div className="light-leak" />
+              
+              {/* Vertical center divider for desktop */}
+              <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-[1px] bg-border -translate-x-1/2" />
 
-              <div className="relative z-10">
-                <div className="mb-10">
-                  <p className="text-editorial-caption text-text-muted mb-4">
+              <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+                <div className="flex flex-col justify-center">
+                  <p className="text-editorial-caption text-text-muted mb-6">
                     VISION
                   </p>
-                  <p className="text-editorial-subheading text-text-primary font-light italic">
+                  <p className="text-editorial-subheading text-text-primary font-light italic leading-relaxed">
                     &ldquo;{profileData.vision}&rdquo;
                   </p>
                 </div>
 
-                <div className="w-full h-[1px] bg-border mb-10" />
+                {/* Divider for mobile (horizontal) */}
+                <div className="md:hidden w-full h-[1px] bg-border" />
 
-                <div>
-                  <p className="text-editorial-caption text-text-muted mb-4">
+                <div className="flex flex-col justify-center">
+                  <p className="text-editorial-caption text-text-muted mb-6">
                     MISSION
                   </p>
-                  <p className="text-editorial-subheading text-text-primary font-light italic">
+                  <p className="text-editorial-subheading text-text-primary font-light italic leading-relaxed">
                     &ldquo;{profileData.mission}&rdquo;
                   </p>
                 </div>
