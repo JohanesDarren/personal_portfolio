@@ -16,7 +16,6 @@ export default function PixelFloaters() {
   // across the long scroll page height.
   // Using top values corresponding to different sections of the layout.
   const floaters = [
-    { id: 1, top: "15vh", left: "6%", size: 75, delay: 0 },
     { id: 3, top: "130vh", right: "5%", size: 85, delay: 1.5 },
     { id: 5, top: "270vh", left: "5%", size: 80, delay: 0.8 },
     { id: 2, top: "420vh", right: "7%", size: 90, delay: 2.2 },

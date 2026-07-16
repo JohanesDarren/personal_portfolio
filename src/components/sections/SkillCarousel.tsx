@@ -18,7 +18,7 @@ import {
 // Define the skill type
 type Skill = {
   name: string;
-  icon: React.ElementType;
+  icon: React.ComponentType<{ className?: string }>;
 };
 
 // Map exactly to the user's requested skills

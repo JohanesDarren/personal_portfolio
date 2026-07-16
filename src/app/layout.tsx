@@ -5,6 +5,7 @@ import "./globals.css";
 import FilmGrain from "@/components/FilmGrain";
 import Marginalia from "@/components/Marginalia";
 import PixelFloaters from "@/components/ui/PixelFloaters";
+import ScrollStarWrapper from "@/components/ui/ScrollStarWrapper";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-heading",
@@ -59,6 +60,7 @@ export default function RootLayout({
         <FilmGrain />
         <Marginalia />
         <PixelFloaters />
+        <ScrollStarWrapper />
         <main>{children}</main>
       </body>
     </html>
