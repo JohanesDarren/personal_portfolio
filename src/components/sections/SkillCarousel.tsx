@@ -59,7 +59,7 @@ const skills: Skill[] = [
 
 export default function SkillCarousel() {
   return (
-    <section className="w-full py-8 bg-black overflow-hidden border-y border-[#1a1a1a]">
+    <section className="w-full py-8 bg-transparent overflow-hidden">
       {/* Container for the scrolling track */}
       <div className="relative flex w-full items-center">
         
@@ -102,9 +102,7 @@ export default function SkillCarousel() {
           
         </div>
         
-        {/* Edge Gradients for sleek fade-in/out effect */}
-        <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-black to-transparent pointer-events-none" />
-        <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-black to-transparent pointer-events-none" />
+        {/* Edge Gradients removed to avoid masking the starry background */}
         
       </div>
     </section>

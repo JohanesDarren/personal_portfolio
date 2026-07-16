@@ -14,13 +14,15 @@ export default function FooterSection() {
   const bestLetters = "BEST".split("");
 
   return (
-    <footer
+    <motion.footer
       ref={sectionRef}
       id="contact"
-      className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 md:py-24 overflow-hidden"
+      className="relative w-full flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 md:py-24 overflow-hidden"
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-10%" }}
+      transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1] }}
     >
-      <div className="slide-border-top" />
-      
       {/* Prismatic Light Leak (Sprinkles at sides) */}
       <div className="absolute -left-20 top-1/3 pointer-events-none -z-10 mix-blend-screen">
         <GlowingAura size={400} />
@@ -130,6 +132,6 @@ export default function FooterSection() {
           CRAFTED WITH PRECISION
         </p>
       </motion.div>
-    </footer>
+    </motion.footer>
   );
 }

@@ -212,10 +212,42 @@ body {
 
 /* --- Section Base --- */
 .section-container {
-  min-height: 100vh;
   position: relative;
   display: flex;
   align-items: center;
+}
+
+/* --- Smooth Section Fade Connector ---
+   A soft gradient that blends the top of each section
+   into the previous one, eliminating hard cuts. */
+.section-fade-in {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-dark) 0%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 5;
+}
+
+.section-fade-out {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(
+    to top,
+    var(--color-bg-dark) 0%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 5;
 }
 
 /* --- Prismatic Light Leak --- */
@@ -259,30 +291,4 @@ body {
 ::selection {
   background: var(--color-text-primary);
   color: var(--color-bg-primary);
-}
-
-/* --- Slide Borders --- */
-.slide-border-top {
-  position: absolute;
-  top: 0;
-  left: 2rem;
-  right: 2rem;
-  height: 1px;
-  background-color: var(--color-border);
-  opacity: 0.3;
-  z-index: 10;
-}
-
-@media (min-width: 768px) {
-  .slide-border-top {
-    left: 4rem;
-    right: 4rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .slide-border-top {
-    left: 6rem;
-    right: 6rem;
-  }
 }

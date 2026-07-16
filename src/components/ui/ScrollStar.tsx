@@ -271,11 +271,11 @@ function Particles({ posRef }: { posRef: React.MutableRefObject<THREE.Vector3> }
       sizes[i] *= 0.997; // shrink
     }
 
-    // Flag GPU re-upload
+    // Flag GPU re-upload (guard against race with useEffect)
     const geo = pointsRef.current.geometry;
-    geo.attributes.position.needsUpdate = true;
-    (geo.attributes.aSize as THREE.BufferAttribute).needsUpdate = true;
-    (geo.attributes.aOpacity as THREE.BufferAttribute).needsUpdate = true;
+    if (geo.attributes.position) geo.attributes.position.needsUpdate = true;
+    if (geo.attributes.aSize) (geo.attributes.aSize as THREE.BufferAttribute).needsUpdate = true;
+    if (geo.attributes.aOpacity) (geo.attributes.aOpacity as THREE.BufferAttribute).needsUpdate = true;
   });
 
   return (

@@ -58,7 +58,7 @@ export default function ScrapbookProjects() {
   return (
     <section 
       ref={containerRef} 
-      className="w-full bg-black m-0 p-0 relative"
+      className="w-full bg-transparent m-0 p-0 relative"
       style={{ perspective: '2500px' }}
     >
       <div className="h-screen w-full flex flex-col items-center justify-center overflow-hidden">

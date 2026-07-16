@@ -18,14 +18,16 @@ export default function ExperienceSection() {
   };
 
   return (
-    <section
+    <motion.section
       ref={sectionRef}
       id="experience"
-      className="section-container py-16 md:py-24 px-8 md:px-16 lg:px-24 relative overflow-hidden"
+      className="section-container py-8 px-8 md:px-16 lg:px-24 relative overflow-hidden"
       onMouseMove={handleMouseMove}
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-10%" }}
+      transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1] }}
     >
-      <div className="slide-border-top" />
-      
       {/* Prismatic Light Leak (Sprinkles at sides) */}
       <div className="absolute -left-32 top-1/4 pointer-events-none -z-10 mix-blend-screen">
         <GlowingAura size={500} />
@@ -156,6 +158,6 @@ export default function ExperienceSection() {
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

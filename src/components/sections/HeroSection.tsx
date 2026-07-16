@@ -28,7 +28,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative w-full pt-32 pb-16 flex flex-col items-center justify-center overflow-hidden"
     >
       {/* Central Glowing Aura */}
       <div className="absolute inset-0 flex items-center justify-center">
